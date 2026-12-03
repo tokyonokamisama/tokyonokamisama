@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 <p align="center">
   <img src="./moonlit-workshop.jpg" alt="Tokyoのかみ · 月明かりの小さな工房 — 月夜、樱花、白发神官与小狐狸" width="100%" />
 </p>
@@ -8,42 +10,72 @@
   <sub>Welcome to my little corner of the internet.</sub>
 </p>
 
+<p align="center">
+  <a href="#about">🌸 工房主人</a> ·
+  <a href="#quests">🗝️ 支线任务</a> ·
+  <a href="#cinema">🎞️ 月下放映室</a> ·
+  <a href="#music">🎧 点唱机</a> ·
+  <a href="#screenings">🎟️ 放映目录</a>
+</p>
+
 <p align="center"><img src="./sakura-divider.svg" alt="樱花分隔线" width="100%" /></p>
+
+<a id="about"></a>
+
+<img src="./tokyo-chibi.png" alt="抱着笔记本的白发少年和睡着的小狐狸" width="24%" align="right" />
+
+### 🌸 こんばんは、Tokyo です。
+
+欢迎来到我的月下工房。
+
+喜欢二次元、薄荷青，以及那些  
+「要是能做出来就好了」的小小幻想。
+
+正在学习 AI、编程和电子。  
+想把喜欢的画面变成交互，把生活里的麻烦变成小工具。
+
+<sub>设定是白发神官，日常是和 bug 对线。<br />还在练级，但好奇心已经点满了。</sub>
+
+<br clear="right" />
+
+<p align="center">
+  <img src="./assets/save-file.svg" alt="冒险者存档：Tokyoのかみ · 见习神官 · LV.1 练级中；好奇心 MAX，AI · Agent、编程、电子修行中；装备薄荷青笔记本、樱花发饰、睡着的小狐狸，当前 BGM One Last Kiss" width="100%" />
+</p>
+
+<a id="quests"></a>
+
+### 🗝️ 尚未通关的支线
 
 <table>
 <tr>
-<td width="70%" valign="middle">
-  <h3>🌸 こんばんは、Tokyo です。</h3>
-  <p>欢迎来到我的月下工房。</p>
-  <p>喜欢二次元、薄荷青，以及那些<br />「要是能做出来就好了」的小小幻想。</p>
-  <p>正在学习 AI、编程和电子。<br />想把喜欢的画面变成交互，把生活里的麻烦变成小工具。</p>
-  <p><sub>设定是白发神官，日常是和 bug 对线。<br />还在练级，但好奇心已经点满了。</sub></p>
+<td width="33%" valign="top">
+<b>✦ 让代码学会一点魔法</b><br />
+<sub>QUEST 01 · 进行中</sub>
+<p>研究 AI 与 Agent，试着把想法变成能工作的伙伴。</p>
 </td>
-<td width="30%" align="center" valign="middle">
-  <img src="./tokyo-chibi.png" alt="抱着笔记本的白发少年和睡着的小狐狸" width="210" /><br />
-  <sub>工房主人 · Tokyo</sub>
+<td width="33%" valign="top">
+<b>✦ 给日常装上快捷键</b><br />
+<sub>QUEST 02 · 进行中</sub>
+<p>写自动化工具，连接设备，解决自己的小麻烦。</p>
+</td>
+<td width="33%" valign="top">
+<b>✦ 把喜欢的世界做出来</b><br />
+<sub>QUEST 03 · 进行中</sub>
+<p>探索动漫风界面、交互与各种奇怪但有趣的实验。</p>
 </td>
 </tr>
 </table>
 
-### 🗝️ 尚未通关的支线
-
-- **让代码学会一点魔法**　研究 AI 与 Agent，试着把想法变成能工作的伙伴。
-- **给日常装上快捷键**　写自动化工具，连接设备，解决自己的小麻烦。
-- **把喜欢的世界做出来**　探索动漫风界面、交互与各种奇怪但有趣的实验。
-
-<p align="center"><img src="./sakura-divider.svg" alt="樱花分隔线" width="100%" /></p>
-
 <p align="center">
   <b>🌙 这里是故事的序章。</b><br />
-  <sub>作品慢慢做，世界慢慢探索。</sub><br /><br />
-  <sub>またね。次のセーブポイントで。</sub><br />
-  <sub>下一个存档点见。</sub>
+  <sub>作品慢慢做，世界慢慢探索。工房的灯还亮着，隔壁的放映室也开场了 ↓</sub>
 </p>
 
 <!-- moonlit-anime-club:start -->
 
 <p align="center"><img src="./sakura-divider.svg" alt="樱花分隔线" width="100%" /></p>
+
+<a id="cinema"></a>
 
 <h2 align="center">🎞️ 月下放映室 · 月あかりのシネマ</h2>
 
@@ -77,7 +109,7 @@
 <p>喜欢读书、想写小说的少年。黑发整齐，神情有点拘谨。和茜面对面时，常常没法像在纸上那样把心事说得顺畅。</p>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://bokuyaba-anime.com/character/detail/?chara=01"><img src="./assets/kyotaro-portrait.png" alt="《我心里危险的东西》官网的市川京太郎表情设定图" width="120" /></a>
+<a href="https://bokuyaba-anime.com/character/detail/?chara=01"><img src="./assets/kyotaro-avatar.png" alt="市川京太郎头像，裁自《我心里危险的东西》官网的表情设定图" width="120" /></a>
 <h3>📚 市川京太郎</h3>
 <p><b>市川 京太郎 ·《我心里危险的东西》</b><br /><sub>僕の心のヤバイやつ · CV 堀江瞬</sub></p>
 <p>单边刘海遮住眼睛，脸上稍微一红就能看出他的心思。内心独白热闹得很，真正开口时却经常比自己想象中温柔。</p>
@@ -120,13 +152,13 @@
 > 我对普通的人类没有兴趣。  
 > —— 凉宫春日 ·《凉宫春日的忧郁》
 
-**放映室手记：** 把这份中二留一点给创造力：日常没有自动长出奇迹，那就试着做出一个有趣的小东西。
+**放映室手记**　把这份中二留一点给创造力：日常没有自动长出奇迹，那就试着做出一个有趣的小东西。
 
 > **「何かを得るためには、それと同等の代価が必要になる」**  
 > 想得到什么，就需要付出同等的代价。  
 > ——《钢之炼金术师》（2003 年版）片头旁白节选
 
-**放映室手记：** 学习需要时间，选择也有代价；但人与人的善意，并不总是一张必须结清的账单。
+**放映室手记**　学习需要时间，选择也有代价；但人与人的善意，并不总是一张必须结清的账单。
 
 <details>
 <summary>🔎 台词出处与阅读说明</summary>
@@ -139,7 +171,6 @@
 - **钢之炼金术师**：[日文旁白摘录](https://aipophia.jp/wisdom/q/work-manga-hagaren-exchange/)
 
 </details>
-
 
 <a id="music"></a>
 
@@ -253,8 +284,9 @@
 <p align="center">
   <b>🌙 散场以后，喜欢的世界还在。</b><br />
   <sub>这里有写到一半的代码，也有舍不得按下停止的片尾曲。</sub><br /><br />
-  <sub>また、好きな世界で会おう。</sub><br />
-  <sub>下次，在喜欢的世界里再见。</sub><br /><br />
+  <sub>また、好きな世界で会おう。次のセーブポイントで。</sub><br />
+  <sub>下次，在喜欢的世界里再见 —— 下一个存档点见。</sub><br /><br />
+  <a href="#top">⇡ 回到工房门口</a><br /><br />
   <sub>非官方同人角落 · 双人合影为 Q 版同人图 · 角色图与动画画面取自对应作品的官方资料</sub>
 </p>
 
