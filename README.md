@@ -1,293 +1,180 @@
+<!-- 本文件由 scripts/switch-theme.sh 从 themes/bungaku/README.md 生成。要修改内容，请改那个文件，再运行切换。 -->
+
 <a id="top"></a>
 
 <p align="center">
-  <img src="./moonlit-workshop.jpg" alt="Tokyoのかみ · 月明かりの小さな工房 — 月夜、樱花、白发神官与小狐狸" width="100%" />
-</p>
-
-<h3 align="center">✦ 今夜も、好きなものをつくろう。</h3>
-<p align="center">
-  今晚，也做一点自己喜欢的东西。<br />
-  <sub>Welcome to my little corner of the internet.</sub>
+  <img src="./assets/bungaku/cover.svg" alt="表纸：竖排书名『東京の神様』，Tokyo 著，朱印「東京」；中央一轮满月，月上竖写「月が綺麗ですね。」——伝・夏目漱石；左侧是虚构的出版社「神様文庫」" width="100%" />
 </p>
 
 <p align="center">
-  <a href="#about">🌸 工房主人</a> ·
-  <a href="#quests">🗝️ 支线任务</a> ·
-  <a href="#cinema">🎞️ 月下放映室</a> ·
-  <a href="#music">🎧 点唱机</a> ·
-  <a href="#screenings">🎟️ 放映目录</a>
-</p>
-
-<p align="center"><img src="./sakura-divider.svg" alt="樱花分隔线" width="100%" /></p>
-
-<a id="about"></a>
-
-<img src="./tokyo-chibi.png" alt="抱着笔记本的白发少年和睡着的小狐狸" width="24%" align="right" />
-
-### 🌸 こんばんは、Tokyo です。
-
-欢迎来到我的月下工房。
-
-喜欢二次元、薄荷青，以及那些  
-「要是能做出来就好了」的小小幻想。
-
-正在学习 AI、编程和电子。  
-想把喜欢的画面变成交互，把生活里的麻烦变成小工具。
-
-<sub>设定是白发神官，日常是和 bug 对线。<br />还在练级，但好奇心已经点满了。</sub>
-
-<br clear="right" />
-
-<p align="center">
-  <img src="./assets/save-file.svg" alt="冒险者存档：Tokyoのかみ · 见习神官 · LV.1 练级中；好奇心 MAX，AI · Agent、编程、电子修行中；装备薄荷青笔记本、樱花发饰、睡着的小狐狸，当前 BGM One Last Kiss" width="100%" />
-</p>
-
-<a id="quests"></a>
-
-### 🗝️ 尚未通关的支线
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<b>✦ 让代码学会一点魔法</b><br />
-<sub>QUEST 01 · 进行中</sub>
-<p>研究 AI 与 Agent，试着把想法变成能工作的伙伴。</p>
-</td>
-<td width="33%" valign="top">
-<b>✦ 给日常装上快捷键</b><br />
-<sub>QUEST 02 · 进行中</sub>
-<p>写自动化工具，连接设备，解决自己的小麻烦。</p>
-</td>
-<td width="33%" valign="top">
-<b>✦ 把喜欢的世界做出来</b><br />
-<sub>QUEST 03 · 进行中</sub>
-<p>探索动漫风界面、交互与各种奇怪但有趣的实验。</p>
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <b>🌙 这里是故事的序章。</b><br />
-  <sub>作品慢慢做，世界慢慢探索。工房的灯还亮着，隔壁的放映室也开场了 ↓</sub>
-</p>
-
-<!-- moonlit-anime-club:start -->
-
-<p align="center"><img src="./sakura-divider.svg" alt="樱花分隔线" width="100%" /></p>
-
-<a id="cinema"></a>
-
-<h2 align="center">🎞️ 月下放映室 · 月あかりのシネマ</h2>
-
-<p align="center">
-  <b>把喜欢的人物，留在同一片星空下。</b><br />
-  <sub>青春的心跳 · 没说完的话 · 耳机里的世界</sub>
+  <sub>「月が綺麗ですね。」—— 据说夏目漱石把 <i>I love you</i> 译成了这样一句。</sub><br />
+  <sub>出处不可考，多半是后人的附会。可这个世界，确实值得被这样温柔地翻译一次。</sub>
 </p>
 
 <p align="center">
-  <img src="./assets/moonlit-kotaro-kyotaro.jpg" alt="安昙小太郎和市川京太郎在月夜樱花下看电影的 Q 版双人同人图" width="100%" />
-  <br /><sub>今夜の同席者 / 小太郎 · 京太郎</sub>
+  <a href="#jo">序</a> ·
+  <a href="#shoka">书架</a> ·
+  <a href="#tsuki">两句 I love you</a> ·
+  <a href="#shiki">四季</a> ·
+  <a href="#shippitsu">执笔中</a> ·
+  <a href="#okuzuke">奥付</a>
 </p>
+
+<p align="center"><sub>📖 当前装帧：<b>文学版</b>　｜　换一种装帧看看：<a href="./themes/moonlit/">🌙 月下工房版</a></sub></p>
+
+<p align="center"><img src="./assets/bungaku/divider.svg" alt="" width="100%" /></p>
+
+<a id="jo"></a>
+
+## 序　あるいは自己紹介
 
 <p align="center">
-  <a href="#residents">常驻席位</a> ·
-  <a href="#quotes">台词留声机</a> ·
-  <a href="#music">月下点唱机</a> ·
-  <a href="#screenings">放映目录</a>
+  <img src="./assets/bungaku/genko.svg" alt="四百字原稿用纸，竖排手稿：吾輩は見習いである。腕前はまだ無い。長いコンパイルを抜けると、そこはエラーであった。恥の多いコードを書いて来ました。それでも、夜が明ければまた書くのだ。機械に言葉を教え、暮らしにスイッチを付け、好きな世界を写したい。どれも未完の原稿である。見習いの神様、ただいま修行中。左侧有编辑的红笔批注和「未完」印章。" width="100%" />
 </p>
-
-<a id="residents"></a>
-
-### 🪑 常驻席位 · 小太郎与京太郎
-
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-<a href="https://tsukigakirei.jp/charactor/"><img src="./assets/kotaro-portrait.png" alt="《月色真美》官网的安昙小太郎角色头像" width="120" /></a>
-<h3>🌙 安昙小太郎</h3>
-<p><b>安曇 小太郎 ·《月色真美》</b><br /><sub>月がきれい · CV 千叶翔也</sub></p>
-<p>喜欢读书、想写小说的少年。黑发整齐，神情有点拘谨。和茜面对面时，常常没法像在纸上那样把心事说得顺畅。</p>
-</td>
-<td width="50%" align="center" valign="top">
-<a href="https://bokuyaba-anime.com/character/detail/?chara=01"><img src="./assets/kyotaro-avatar.png" alt="市川京太郎头像，裁自《我心里危险的东西》官网的表情设定图" width="120" /></a>
-<h3>📚 市川京太郎</h3>
-<p><b>市川 京太郎 ·《我心里危险的东西》</b><br /><sub>僕の心のヤバイやつ · CV 堀江瞬</sub></p>
-<p>单边刘海遮住眼睛，脸上稍微一红就能看出他的心思。内心独白热闹得很，真正开口时却经常比自己想象中温柔。</p>
-</td>
-</tr>
-</table>
-
-#### 🎬 动画里的样子
-
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-<a href="https://tsukigakirei.jp/story/03.html"><img src="./assets/kotaro-still.jpg" alt="《月色真美》第 3 集剧照，小太郎和茜坐在神社里说话" width="100%" /></a>
-<p><sub>《月色真美》第 3 集 · 神社里的小太郎</sub></p>
-</td>
-<td width="50%" align="center" valign="top">
-<a href="https://bokuyaba-anime.com/story/detail/?id=1001184"><img src="./assets/kyotaro-still.jpg" alt="《我心里危险的东西》第 3 集官方预告画面，穿着运动服的京太郎" width="100%" /></a>
-<p><sub>《我心里危险的东西》第 3 集 · 官方预告里的京太郎</sub></p>
-</td>
-</tr>
-</table>
-
-<a id="quotes"></a>
-
-### 📻 台词留声机 · ことばの余韻
-
-> **「付き合って」**  
-> 和我交往吧。  
-> —— 安昙小太郎 ·《月色真美》第 3 集
-
-**放映室手记**　茜先抬头说月亮好看，小太郎最后只说了这几个字。那个停顿让一句简单的告白有了分量。
-
-> **「僕は…山田が好きなんだ」**  
-> 我……喜欢山田。  
-> —— 市川京太郎 ·《我心里危险的东西》第 3 集
-
-**放映室手记**　看到山田在保健室里哭，京太郎才认出自己一直绕着走的那份在意。这句话，他先说给了自己听。
-
-> **「ただの人間には興味ありません。」**  
-> 我对普通的人类没有兴趣。  
-> —— 凉宫春日 ·《凉宫春日的忧郁》
-
-**放映室手记**　把这份中二留一点给创造力：日常没有自动长出奇迹，那就试着做出一个有趣的小东西。
-
-> **「何かを得るためには、それと同等の代価が必要になる」**  
-> 想得到什么，就需要付出同等的代价。  
-> ——《钢之炼金术师》（2003 年版）片头旁白节选
-
-**放映室手记**　学习需要时间，选择也有代价；但人与人的善意，并不总是一张必须结清的账单。
 
 <details>
-<summary>🔎 台词出处与阅读说明</summary>
+<summary>📜 译文，以及每一句“借”自哪位文豪</summary>
+<br />
 
-日文为短句摘录，中文为本站译意；「放映室手记」是原创感想，不是角色原话。涉及少量人物心意，未展开关键剧情。
+| 原稿 | 中文 | 致敬 |
+| :-- | :-- | :-- |
+| 吾輩は見習いである。腕前はまだ無い。 | 吾辈是个见习生。本事嘛，还没有。 | 夏目漱石『吾輩は猫である』——「吾輩は猫である。名前はまだ無い。」 |
+| 長いコンパイルを抜けると、そこはエラーであった。 | 穿过漫长的编译，便是报错。 | 川端康成『雪国』——「国境の長いトンネルを抜けると雪国であった。」 |
+| 恥の多いコードを書いて来ました。 | 我写过许多可耻的代码。 | 太宰治『人間失格』——「恥の多い生涯を送って来ました。」 |
+| それでも、夜が明ければまた書くのだ。 | 即便如此，天一亮，还是要接着写。 | 原创 |
+| 機械に言葉を教え、暮らしにスイッチを付け、好きな世界を写したい。 | 想教机器说话，给日子装上开关，把喜欢的世界写下来。 | 原创：AI、编程与电子 |
+| どれも未完の原稿である。 | 每一篇，都还是未完的原稿。 | 原创 |
+| 見習いの神様、ただいま修行中。 | 见习的神明，正在修行。 | 原创 |
 
-- **月色真美**　[第 3 集官网](https://tsukigakirei.jp/story/03.html) · [台词场景回顾](https://minnanasi.net/posts/20170429-0016/)
-- **我心里危险的东西**　[第 3 集官网](https://bokuyaba-anime.com/story/detail/?id=1001184) · [MOVIE WALKER PRESS 名场面回顾](https://press.moviewalker.jp/news/article/1317151/)
-- **凉宫春日的忧郁**：[涼宮ハルヒシリーズ大辞典 · 台词资料](https://w.atwiki.jp/haruhi_dictionary/pages/88.html)
-- **钢之炼金术师**：[日文旁白摘录](https://aipophia.jp/wisdom/q/work-manga-hagaren-exchange/)
+红笔批注是“编辑”留的：<i>「长长的编译」那行，是不是有点像川端老师？</i>　<i>「可耻」那行太像太宰老师了，需要商量。</i>
 
 </details>
 
-<a id="music"></a>
+<p align="center"><img src="./assets/bungaku/divider.svg" alt="" width="100%" /></p>
 
-### 🎧 月下点唱机 · 夜に溶けるプレイリスト
+<a id="shoka"></a>
+
+## 第一章　書架　本棚の前で
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=0Uhh62MUEic">
-    <img src="./assets/moonlit-jukebox.svg" alt="月下点唱机推荐：宇多田光 One Last Kiss，点击前往官方音乐视频" width="100%" />
-  </a>
+  <img src="./assets/bungaku/bookshelf.svg" alt="一排文库本：こころ、吾輩は猫である、夢十夜、舞姫、たけくらべ、羅生門、檸檬、銀河鉄道の夜、山月記、走れメロス、人間失格、桜の森の満開の下、雪国；左边平放着源氏物語和枕草子，书堆上放着一颗柠檬；右边的书挡是一只还没有名字的黑猫" width="100%" />
 </p>
 
 <p align="center">
-  <b>把灯调暗一点，把耳机戴好。</b><br />
-  <sub>有些故事已经散场，旋律却替我们多停留了一会儿。</sub>
+  <sub>日本人管小说的第一句叫「書き出し」。好的开头，一句话就能把人拽进另一个世界。</sub><br />
+  <sub>所以这面书架不写简介，只抄每本书的第一句。</sub>
 </p>
 
-**01 · One Last Kiss — 宇多田光**  
-《新·福音战士剧场版》主题曲 · [▶ 官方 MV](https://www.youtube.com/watch?v=0Uhh62MUEic)  
-轻盈的电子节拍里藏着告别的重量。像晚风吹过车窗，风景已经向后退去，心里却还留着某个人的轮廓。  
-<sub>留给：不想立刻结束的夜晚。</sub>
+| 书 | 第一句 | 读之前想说的 | 全文 |
+| :-- | :-- | :-- | :--: |
+| **こころ**<br /><sub>夏目漱石 · 1914</sub> | 私はその人を常に先生と呼んでいた。 | 一个人到底能对另一个人，坦白到什么程度。 | [阅读](https://www.aozora.gr.jp/cards/000148/card773.html) |
+| **吾輩は猫である**<br /><sub>夏目漱石 · 1905</sub> | 吾輩は猫である。名前はまだ無い。 | 一只猫冷眼旁观人类的聪明与可笑。书架尽头那只，就是它。 | [阅读](https://www.aozora.gr.jp/cards/000148/card789.html) |
+| **夢十夜**<br /><sub>夏目漱石 · 1908</sub> | こんな夢を見た。 | 十个梦，每个都只有几页，读完却很久醒不过来。 | [阅读](https://www.aozora.gr.jp/cards/000148/card799.html) |
+| **舞姫**<br /><sub>森鷗外 · 1890</sub> | 石炭をば早や積み果てつ。 | 柏林、留学、前程与爱情，一场用文言写成的悔恨。 | [阅读](https://www.aozora.gr.jp/cards/000129/card682.html) |
+| **たけくらべ**<br /><sub>樋口一葉 · 1895</sub> | 廻れば大門の見返り柳いと長けれど、 | 孩子们比个子的年纪，一转眼就过去了。 | [阅读](https://www.aozora.gr.jp/cards/000064/card389.html) |
+| **羅生門**<br /><sub>芥川龍之介 · 1915</sub> | ある日の暮方の事である。一人の下人が、羅生門の下で雨やみを待っていた。 | 善与恶之间，有时只隔一场雨。 | [阅读](https://www.aozora.gr.jp/cards/000879/card127.html) |
+| **檸檬**<br /><sub>梶井基次郎 · 1925</sub> | えたいの知れない不吉な塊が私の心を始終圧えつけていた。 | 他把一颗柠檬留在书店的画册堆上，假装那是一颗炸弹。书架左边那颗，就是向它致意。 | [阅读](https://www.aozora.gr.jp/cards/000074/card424.html) |
+| **銀河鉄道の夜**<br /><sub>宮沢賢治 · 约 1927</sub> | ではみなさんは、……このぼんやりと白いものがほんとうは何かご承知ですか。 | 坐上开往星空的列车，去问「真正的幸福」是什么。 | [阅读](https://www.aozora.gr.jp/cards/000081/card456.html) |
+| **山月記**<br /><sub>中島敦 · 1942</sub> | 隴西の李徴は博学才穎、…… | 「臆病な自尊心と、尊大な羞恥心」——写代码的人读了也会心虚。 | [阅读](https://www.aozora.gr.jp/cards/000119/card624.html) |
+| **走れメロス**<br /><sub>太宰治 · 1940</sub> | メロスは激怒した。 | 史上最理直气壮的开头。为了朋友，一路狂奔。 | [阅读](https://www.aozora.gr.jp/cards/000035/card1567.html) |
+| **人間失格**<br /><sub>太宰治 · 1948</sub> | 恥の多い生涯を送って来ました。 | 一个总在扮演小丑的人，写给世界的手记。<sub>（引句为「第一の手記」开头）</sub> | [阅读](https://www.aozora.gr.jp/cards/000035/card301.html) |
+| **桜の森の満開の下**<br /><sub>坂口安吾 · 1947</sub> | 桜の花が咲くと……浮かれて陽気になりますが、これは嘘です。 | 满开的樱花林下，其实冷得吓人。 | [阅读](https://www.aozora.gr.jp/cards/001095/card42618.html) |
+| **雪国**<br /><sub>川端康成 · 1937</sub> | 国境の長いトンネルを抜けると雪国であった。 | 日本文学里最有名的一句开头，也是本页序章「借」得最狠的一句。 | <sub>去书店</sub> |
+| **源氏物語**<br /><sub>紫式部 · 约 1008</sub> | いづれの御時にか、女御、更衣あまたさぶらひたまひける中に、 | 一千年前的长篇小说，平放在书架最底下，压得住一切。<sub>（链接为与谢野晶子现代语译）</sub> | [阅读](https://www.aozora.gr.jp/cards/000052/card5016.html) |
+| **枕草子**<br /><sub>清少納言 · 约 1000</sub> | 春はあけぼの。 | 世界上最早的「我喜欢的东西清单」之一。 | — |
 
-> *Can you give me one last kiss?*
+<p align="center"><sub>青空文库是收录日本公有领域作品的免费电子图书馆，点进去就能读全文。</sub></p>
 
-[♫ 查看完整歌词 · 歌ネット](https://www.uta-net.com/song/298948/)
+<p align="center"><img src="./assets/bungaku/divider.svg" alt="" width="100%" /></p>
+
+<a id="tsuki"></a>
+
+## 第二章　二つの「I love you」
+
+明治时代的日本，还没有一句现成的话，能直接对应英语里的 *I love you*。于是关于怎么翻译它，留下了两个常被一起讲起的故事。
+
+> **「月が綺麗ですね。」**  
+> 今晚的月色真美。  
+> —— 传为夏目漱石所译
+
+据说漱石当英语老师时，看到学生把 *I love you* 直译成「我爱你」，便说：日本人不这么讲，写「月色真美」就够了。这个故事流传极广，却**找不到可靠的出处**，大概率是后人的附会。
+
+> **「死んでもいいわ。」**  
+> 就算死了，也甘心。  
+> —— 二葉亭四迷译，屠格涅夫《阿霞》（日译名『片恋』）
+
+这一句倒是有据可查：小说里女主角回应告白时只说了一个词 *Ваша…*（“我是你的……”），二叶亭四迷把它译成了这样一句。只是严格说来，它译的也不是 *I love you*。
+
+一句含蓄到只谈月亮，一句决绝到谈生死。**翻译最难的从来不是词，而是那个人说这句话时的心。**
+
+<p align="center"><img src="./assets/bungaku/divider.svg" alt="" width="100%" /></p>
+
+<a id="shiki"></a>
+
+## 第三章　四季の句
+
+<p align="center">
+  <img src="./assets/bungaku/haiku.svg" alt="四张挂在竹竿上的短册，从右到左为春夏秋冬：菜の花や月は東に日は西に（与謝蕪村）、閑さや岩にしみ入る蝉の声（松尾芭蕉）、柿くへば鐘が鳴るなり法隆寺（正岡子規）、是がまあつひの栖か雪五尺（小林一茶）" width="100%" />
+</p>
+
+| 季 | 句 | 意译 |
+| :--: | :-- | :-- |
+| 🌸 春 | 菜の花や　月は東に　日は西に<br /><sub>与謝蕪村</sub> | 油菜花开满了原野。月亮从东边升起，太阳正往西边落下。 |
+| 🌿 夏 | 閑さや　岩にしみ入る　蝉の声<br /><sub>松尾芭蕉</sub> | 好静啊。蝉声一声声，渗进了岩石里。 |
+| 🍂 秋 | 柿くへば　鐘が鳴るなり　法隆寺<br /><sub>正岡子規</sub> | 刚咬了一口柿子，法隆寺的钟声就响了。 |
+| ❄️ 冬 | 是がまあ　つひの栖か　雪五尺<br /><sub>小林一茶</sub> | 这里，就是我最后的栖身之处吗？雪积了五尺深。 |
+
+<p align="center"><sub>五·七·五，一共十七个音。季节，用这么多就够了。</sub></p>
+
+<p align="center"><img src="./assets/bungaku/divider.svg" alt="" width="100%" /></p>
+
+<a id="shippitsu"></a>
+
+## 第四章　執筆中の原稿
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<h4>02 · 斜陽 / 斜阳</h4>
-<p><b>ヨルシカ / Yorushika</b><br /><sub>《我心里危险的东西》第一季 OP</sub></p>
-<p>吉他像傍晚的光，明亮里带一点酸涩。很适合小太郎和京太郎身边那些还没说出口的心事。</p>
-<p><a href="https://www.youtube.com/watch?v=Za2FmwuIEwY">▶ 官方无字幕 OP</a></p>
+<td width="33%" valign="top">
+<sub>原稿　其の一　·　執筆中</sub><br />
+<b>『機械に言葉を教える話』</b><br />
+<sub>教机器说话的故事</sub>
+<p>研究 AI 与 Agent，试着把想法变成能一起工作的伙伴。</p>
 </td>
-<td width="50%" valign="top">
-<h4>03 · イマココ / 此时此地</h4>
-<p><b>东山奈央</b><br /><sub>《月色真美》OP</sub></p>
-<p>清透、轻快，像放学后绕远一点的回家路。还不太会表达喜欢，却已经开始期待明天。</p>
-<p><a href="https://www.youtube.com/watch?v=ZGHRRdMWSIw">▶ 官方 MV</a></p>
+<td width="33%" valign="top">
+<sub>原稿　其の二　·　執筆中</sub><br />
+<b>『暮らしにスイッチを付ける話』</b><br />
+<sub>给日子装上开关的故事</sub>
+<p>写自动化小工具，连接设备，学一点电子，解决生活里的小麻烦。</p>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h4>04 · 月がきれい / 月色真美</h4>
-<p><b>东山奈央</b><br /><sub>《月色真美》ED</sub></p>
-<p>把热闹慢慢放轻的一首歌。适合夜里看完一集之后，留着片尾，暂时什么也不做。</p>
-<p><a href="https://www.youtube.com/watch?v=Yeyo54qc4Cg">▶ 官方音源</a></p>
-</td>
-<td width="50%" valign="top">
-<h4>05 · Anytime Anywhere</h4>
-<p><b>milet</b><br /><sub>《葬送的芙莉莲》第一季 ED</sub></p>
-<p>温柔的开头，慢慢铺开的辽阔感。像很久以后回望一段旅程，才发现那些日常一直在心里发光。</p>
-<p><a href="https://www.youtube.com/watch?v=r105CzDvoo0">▶ 官方 MV</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h4>06 · more than words</h4>
-<p><b>羊文学</b><br /><sub>《咒术回战》第二季「涩谷事变」ED</sub></p>
-<p>朦胧的人声和吉他，像城市夜色里的独白。疲惫、犹豫与一点点倔强，都能留在这首歌里。</p>
-<p><a href="https://www.youtube.com/watch?v=kGY6N9DL4Jw">▶ 官方 MV</a></p>
-</td>
-<td width="50%" valign="top">
-<h4>07 · かたわれ時 / 黄昏之时</h4>
-<p><b>RADWIMPS</b><br /><sub>《你的名字。》原声配乐 · BGM</sub></p>
-<p>没有人声，让钢琴替画面呼吸。适合看书、写一点代码，或者单纯望着窗外发呆。</p>
-<p><a href="https://www.youtube.com/watch?v=mhpRipG9Zss">▶ 官方音源</a></p>
+<td width="33%" valign="top">
+<sub>原稿　其の三　·　執筆中</sub><br />
+<b>『好きな世界を写す話』</b><br />
+<sub>把喜欢的世界写下来的故事</sub>
+<p>探索各种风格的界面与交互。这个主页，也是其中一篇。</p>
 </td>
 </tr>
 </table>
 
-#### 💿 夏夜加映 · 岩鸢游泳部精选
+<p align="center"><sub>每一篇都还没写完。好在文豪们也都改过很多稿。</sub></p>
 
-- **08 · Rage on — OLDCODEX** · 第一季 OP  
-  吉他一响就有站上出发台的紧张感。[Lantis 官方 MV](https://www.youtube.com/watch?v=P8JV2xnyJ9Q)
-- **09 · SPLASH FREE — STYLE FIVE** · 第一季 ED  
-  五位主角声优一起唱，节拍俏皮，适合给训练后的夏夜加点热闹。[动画官网试听](https://1st.iwatobi-sc.com/sp/product/cd/ed/)
-- **10 · A boy in the water — 加藤达也** · 第一季 BGM  
-  想让耳机里只剩配乐时，听这首。它是原声专辑第一碟的第 2 轨。[Apple Music 原声专辑](https://music.apple.com/gd/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-free-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF-ever-blue-sounds/1584268225)
-- **11 · EVER BLUE — STYLE FIVE** · 第一季特别 ED  
-  更适合留到最后一首。听着会想起接力的那一刻，和几个朋友游过同一片水。[Apple Music 原声专辑 · 第二碟第 26 轨](https://music.apple.com/gd/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-free-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF-ever-blue-sounds/1584268225)
+<p align="center"><img src="./assets/bungaku/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><sub>点击各曲目旁的链接收听 · 听感文字为原创</sub></p>
+<a id="okuzuke"></a>
 
-<a id="screenings"></a>
-
-### 🎟️ 今夜想进入哪个世界？
-
-<details open>
-<summary>🌸 青春馆 · 连一句「喜欢」都要练习很久</summary>
-
-**《月色真美》** — 把镜头交给普通的放学路、手机消息和不太熟练的初恋。  
-**《我心里危险的东西》** — 在内心戏和笨拙相处之间，看一个人慢慢走出自我否定。
-
-*这一馆留给：那些小到不值一提，却会在心里停留很久的瞬间。*
-
-</details>
-
-<details>
-<summary>🌌 深夜馆 · 自我、代价与不普通的日常</summary>
-
-**《新世纪福音战士》** — 巨大机体背后，是人对认可的渴望与靠近彼此的困难。  
-**《钢之炼金术师》** — 从等价交换出发，追问失去、责任与人能够守住的底线。  
-**《凉宫春日的忧郁》** — 当一个不愿接受无聊日常的人，遇上了真正不普通的世界。
-
-*可以带着问题离场，不必在片尾之前想明白人生。*
-
-</details>
-
-<p align="center"><img src="./sakura-divider.svg" alt="樱花分隔线" width="100%" /></p>
+## 奥付
 
 <p align="center">
-  <b>🌙 散场以后，喜欢的世界还在。</b><br />
-  <sub>这里有写到一半的代码，也有舍不得按下停止的片尾曲。</sub><br /><br />
-  <sub>また、好きな世界で会おう。次のセーブポイントで。</sub><br />
-  <sub>下次，在喜欢的世界里再见 —— 下一个存档点见。</sub><br /><br />
-  <a href="#top">⇡ 回到工房门口</a><br /><br />
-  <sub>非官方同人角落 · 双人合影为 Q 版同人图 · 角色图与动画画面取自对应作品的官方资料</sub>
+  <img src="./assets/bungaku/colophon.svg" alt="奥付：『東京の神様』初版 二〇二六年十一月八日 月下工房版；第二版 二〇二六年十二月三日 文学版；著者 Tokyo；発行所 GitHub tokyonokamisama；装幀 明朝体・原稿用紙・朱印；落丁・乱丁本は、プルリクエストにてお取り替えいたします。左为检印，右为神様文庫社标，定价：好奇心一颗。" width="100%" />
 </p>
 
-<!-- moonlit-anime-club:end -->
+<p align="center">
+  <b>装帧を替える · 换一种装帧</b><br />
+  <sub>同一本书，可以有不同的封面。</sub><br /><br />
+  📖 <b>文学版</b>（第二版 · 当前）　｜　🌙 <a href="./themes/moonlit/">月下工房版</a>（初版）<br /><br />
+  <sub><a href="./themes/">关于装帧</a>　·　<a href="#top">⇡ 回到封面</a></sub>
+</p>
+
+<p align="center">
+  <sub>引文均为短句摘录，除《雪国》一句外都出自已进入公有领域的作品；中文为本页意译，「读之前想说的」是原创感想。</sub><br />
+  <sub>字体：Noto Serif CJK JP（SIL Open Font License），已转为图形，任何设备上看到的都是同一种明朝体。</sub>
+</p>
